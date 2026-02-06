@@ -1,0 +1,5 @@
+w =float(input("weight in (kg): "))
+h =float(input("height in (meters): "))
+bmi = w / (h * h)
+print(f"your bmi is {bmi}")
+print("healthy range for bmi is 18.5-24.5")
